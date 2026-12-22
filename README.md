@@ -37,6 +37,12 @@ cp -R plugins/<plugin-name>/skills/<skill-name> ~/.claude/skills/
 |--------|---------|-------------|
 | [crucible-fuzzing](plugins/crucible-fuzzing/) | 1.4.0 | Plan, build, run and triage [Crucible](https://github.com/asymmetric-research/crucible) fuzzing campaigns on Solana and Anchor programs |
 
+### Security readiness
+
+| Plugin | Version | Description |
+|--------|---------|-------------|
+| [codespect-advent-review](plugins/codespect-advent-review/) | 1.0.0 | Review a crypto project's repo, setup and live contracts against the 23 doors of the CODESPECT Security Advent Calendar 2026 |
+
 Each plugin folder has a README with what the skill changes, the test results, the validated tool
 versions and the known limits.
 

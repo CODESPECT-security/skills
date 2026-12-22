@@ -1,0 +1,12 @@
+{
+  "name": "codespect-advent-review",
+  "description": "Review a crypto project's repo, setup and live contracts against the 23 doors of the CODESPECT Security Advent Calendar 2026.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CODESPECT"
+  },
+  "homepage": "https://github.com/CODESPECT-security/skills/tree/main/plugins/codespect-advent-review",
+  "repository": "https://github.com/CODESPECT-security/skills",
+  "license": "MIT",
+  "keywords": ["security", "opsec", "readiness", "multisig", "ci", "incident-response", "advent", "defi"]
+}
