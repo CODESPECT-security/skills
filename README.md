@@ -41,7 +41,7 @@ cp -R plugins/<plugin-name>/skills/<skill-name> ~/.claude/skills/
 
 | Plugin | Version | Description |
 |--------|---------|-------------|
-| [codespect-advent-review](plugins/codespect-advent-review/) | 1.0.0 | Review a crypto project's repo, setup and live contracts against the 23 doors of the CODESPECT Security Advent Calendar 2026 |
+| [codespect-advent-review](plugins/codespect-advent-review/) | 1.0.1 | Review a crypto project's repo, setup and live contracts against the 23 doors of the CODESPECT Security Advent Calendar 2026 |
 
 Each plugin folder has a README with what the skill changes, the test results, the validated tool
 versions and the known limits.
