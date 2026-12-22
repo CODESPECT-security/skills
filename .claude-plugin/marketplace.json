@@ -12,6 +12,12 @@
       "source": "./plugins/crucible-fuzzing",
       "description": "Plan, build, run and triage Crucible fuzzing campaigns on Solana and Anchor programs.",
       "category": "security"
+    },
+    {
+      "name": "codespect-advent-review",
+      "source": "./plugins/codespect-advent-review",
+      "description": "Review a crypto project's repo, setup and live contracts against the 23 doors of the CODESPECT Security Advent Calendar 2026.",
+      "category": "security"
     }
   ]
 }
