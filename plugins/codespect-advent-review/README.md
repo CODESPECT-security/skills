@@ -81,8 +81,11 @@ You:    lending market on Base, live, full
 Claude: Step 2 of 5 · Reading the repo (read-only).
 Claude: Step 2b · Can I read the live contracts with cast (read-only, no transactions, no keys)?
         I would check 9 addresses on Base.
-Claude: Step 3 of 5 · Questions, candle 2. Answer yes / no / not sure, or skip.
-        1. Do new joiners start without push to main, CI secrets, deployer key or registrar login?
+Claude: Step 3 of 5 · Questions, one at a time. Answer yes / no / not sure, or skip.
+        Say "batch" to get them in groups, or "report" to stop and get the report.
+        Question 1 of 24 · Door 1. Is there a written list of every key and role that
+        can move funds, upgrade or pause, with one named owner each?
+You:    no
         ...
 Claude: Step 5 of 5 · Report.
         # Advent Review · <your project>
