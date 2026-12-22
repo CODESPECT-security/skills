@@ -1,6 +1,6 @@
 # Candle 4 · When it goes wrong (doors 20 to 23)
 
-How to use this file: these doors are mostly about people and documents. Run the repo checks, then ask the **[core]** questions in one batch.
+How to use this file: these doors are mostly about people and documents. Run the repo checks, then ask the **[core]** questions one at a time (or in one batch, max 6, if the user chose batch mode).
 
 Scoring rule from the spec: missing incident readiness (doors 20 to 23) on a live protocol is at least High. If the project is not live yet, lower it by one level and say so.
 

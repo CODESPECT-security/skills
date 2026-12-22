@@ -92,13 +92,18 @@ If any condition is missing, skip it and list the open on-chain questions under 
 ### Step 3 · Interview
 
 Ask what the repo could not show. Rules:
-- Batches by candle, at most 6 questions per message.
+- One question per message, in candle order. Wait for the answer before the next one.
+- Show progress on each question, for example "Question 3 of 24 · Door 4". Update the total when an answer or the repo makes a question unnecessary.
+- With the first question, say once: "Say 'batch' to get the questions in groups, or 'report' to stop and get the report." On "batch", group by candle, at most 6 questions per message.
+- Never put a permission request (scanner, network, on-chain) in the same message as an interview question. Ask for permission on its own and wait for the reply.
 - Answers: yes / no / not sure. "Skip" is fine.
 - Ask only **[core]** questions by default, about 30 in total for a full review. Drop any question the repo already answered. Ask non-core questions only if the user wants depth or a core answer opens it up.
-- Number the questions so the user can answer in one line, for example "1 y, 2 n, 3 not sure, 4 skip".
+- In batch mode, number the questions so the user can answer in one line, for example "1 y, 2 n, 3 not sure, 4 skip".
 - "Not sure" is `? Unknown` and counts as a finding. "Skip" is `? Unknown` with reason "skipped".
 
-If the user does not answer at all, do not keep asking. Mark all Q checks `? Unknown` and write the report.
+If a reply answers only part of what you asked, or something else, handle it, then ask the open question again once. A partial reply is not a "skip". If the second try also gets no answer, mark that question `? Unknown` with reason "no answer" and go on to the next one.
+
+Write the report when all questions are done, or when the user says "report". Then mark every open question `? Unknown`. If no user is present (for example an automated run), do not ask: mark all Q checks `? Unknown` and write the report.
 
 ### Step 4 · Score
 
@@ -137,7 +142,10 @@ You: Step 2 of 5 · Reading the repo (read-only). Gitleaks is installed. Can I r
 
 ...
 
-You: Step 3 of 5 · Questions, candle 2 (People and accounts). Answer yes / no / not sure, or skip.
-1. Do new joiners start without push to main, CI secrets, deployer key or registrar login?
-2. Is SMS still a 2FA or recovery method on work email, password manager, registrar, GitHub, cloud or exchange?
+You: Step 3 of 5 · Questions, one at a time. Answer yes / no / not sure, or skip. Say "batch" to get them in groups, or "report" to stop and get the report.
+Question 1 of 24 · Door 1. Is there a written list of every key and role that can move funds, upgrade or pause, with one named owner each and where it physically lives?
+
+User: no
+
+You: Question 2 of 24 · Door 2. Do developers and signers never run code from strangers (job "test tasks", random repos) on work machines?
 ...

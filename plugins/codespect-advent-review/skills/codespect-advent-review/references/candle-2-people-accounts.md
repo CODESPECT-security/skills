@@ -1,6 +1,6 @@
 # Candle 2 · People and accounts (doors 8 to 12)
 
-How to use this file: most of this candle cannot be seen in a repo. Ask the **[core]** questions in one batch (max 6), yes / no / not sure, "skip" allowed. Run the few repo checks first so you do not ask what you already know.
+How to use this file: most of this candle cannot be seen in a repo. Ask the **[core]** questions one at a time (or in one batch, max 6, if the user chose batch mode), yes / no / not sure, "skip" allowed. Run the few repo checks first so you do not ask what you already know.
 
 ---
 
